@@ -6,7 +6,7 @@ Welcome to the [**SampleStore**](https://github.com/AminaElsheikh/DEFC.Util.Repo
 
 ## 🚀 Quick Overview
 
-This [project](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-guide) features:
+This [project](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/wiki/Step-by-step-practice-sample-guide) features:
 
 - A sample SQL Server database with key entities: `Products`, `Customers`, `Orders`, `OrderItems`, and `ProductCategories`.
 - Auto-generated **Repository + Service** layers using stored procedures.
