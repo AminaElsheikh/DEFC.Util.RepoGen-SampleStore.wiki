@@ -1,6 +1,6 @@
 # 🏬 SampleStore API – RepoGen Training Project
 
-Welcome to the [**SampleStore**](https://github.com/AminaElsheikh/DEFC.Util.RepoGen/wiki/Step-by-step-practice-sample-guide) onboarding project! This repo demonstrates how to build a robust **.NET 6 Web API** using the `DEFC.Util.RepoGen` CLI tool — to auto-generate repositories, services, DTOs, and controller logic from **SQL Server stored procedures**.
+Welcome to the [**SampleStore**](https://github.com/AminaElsheikh/DEFC.Util.RepoGen-SampleStore/wiki/Step-by-step-practice-sample-guide) onboarding project! This repo demonstrates how to build a robust **.NET 6 Web API** using the `DEFC.Util.RepoGen` CLI tool — to auto-generate repositories, services, DTOs, and controller logic from **SQL Server stored procedures**.
 
 ---
 
